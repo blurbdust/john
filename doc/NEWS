@@ -493,6 +493,11 @@ Major changes from 1.9.0-jumbo-1 (May 2019) in this bleeding-edge version:
   syntax, where digest length selects MD5 (32), SHA1 (40), or SHA256 (64).
   [HD Moore; 2026]
 
+- Added the sccm format and sccm2john.py for ConfigMgr (SCCM, MECM) task
+  sequence media variables files, protected by a media password with
+  AES-128, AES-256 or 3DES.  The hashes are those PXEThief prints.
+  [blurbdust; 2026]
+
 
 Major changes from 1.8.0-jumbo-1 (December 2014) to 1.9.0-jumbo-1 (May 2019):
 
